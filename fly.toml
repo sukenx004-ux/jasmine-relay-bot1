@@ -1,0 +1,12 @@
+app = "jasmine-relay-bot"
+primary_region = "sin"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  DATA_DIR = "/data"
+
+[mounts]
+  source = "jasmine_data"
+  destination = "/data"
